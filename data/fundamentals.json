@@ -44,23 +44,23 @@
     "usd_brl": {
       "symbol": "BRL=X",
       "label": "USD/BRL",
-      "date": "2026-11-30",
-      "value": 5.557600021362305,
-      "prior_value": 5.650300025939941,
-      "prior_date": "2026-11-27",
-      "change": -0.09270000457763672,
-      "change_pct": -1.6406209254740562,
+      "date": "2026-12-02",
+      "value": 5.589600086212158,
+      "prior_value": 5.567399978637695,
+      "prior_date": "2026-12-01",
+      "change": 0.02220010757446289,
+      "change_pct": 0.3987517990380692,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-11-30",
-      "value": 104.4229965209961,
-      "prior_value": 104.01000213623047,
-      "prior_date": "2026-11-27",
-      "change": 0.412994384765625,
-      "change_pct": 0.39707179721493724,
+      "date": "2026-12-02",
+      "value": 104.74700164794922,
+      "prior_value": 104.72000122070312,
+      "prior_date": "2026-12-01",
+      "change": 0.02700042724609375,
+      "change_pct": 0.025783448177381964,
       "source": "Yahoo Finance"
     }
   },
@@ -732,6 +732,24 @@
       "discovered_by": "Google News RSS"
     },
     {
+      "date": "2026-12-01",
+      "title": "Coffee Prices Pressured Amid Signs of Abundant Supplies - TradingView",
+      "domain": "TradingView",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHlOOEJBdnUyMEpTVWFPY1Zsa2NfRlJGb0N5b3ZadlhYeG9vOTN5bEhVUEZuaTRrbTlYaE0waE82OVJwcWhFQzBpb05QQW9yX3ZoNlp3S3hFeVV4X1N5Y0kxakxTQS1RWUdweTVtdy1vSXpSNEpWYU5XM3RuWG15Y3A4MVg5OC00VmRxTzBscy1SRTdUWGkyMVVtRTd4Qjkxd0NPcGVqd2JON0pEM2JjY3lxVFc?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Abundant Coffee Supplies Pressures Prices - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeklnWklEN2hZalhMcjhvZEp5ZFcyMmE1bzVBckNoZkQzT1NaUnVjNWh0aWRDSVJkWmlSSTdJTzByZUVyeTZZeHJjS3VjNjdjSGpyTmdpaHJGc25pTm1EMjhYUUlXdEZOMDZxSzF5NlJMY0gzaW5nRVdfdWc3dVdjeFphbEFveDhFcDA4UUJR?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
       "date": "2026-11-30",
       "title": "Coffee Production in India Down Nearly 7% as Arabica Declines - Daily Coffee News by Roast Magazine",
       "domain": "Daily Coffee News by Roast Magazine",
@@ -741,39 +759,21 @@
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-11-30",
-      "title": "Signs of Adequate Supply Weigh on Arabica Coffee Prices - Barchart.com",
-      "domain": "Barchart.com",
+      "date": "2026-11-19",
+      "title": "Brazil’s Record Coffee Harvest Comes with Quality and Stock Concerns - Daily Coffee News by Roast Magazine",
+      "domain": "Daily Coffee News by Roast Magazine",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckRkazFSRE9GSm5fVk44U2lYeWUxX2ZpVW50WWs5cnpGNHh1X3Z5Q1FMYS1oTm9hR0RwQkpNYU9ScUNyNDJBZ0lWa3FMTDVtZHZTME1uREJjVGU5N2hPYm5YemM1dDJHTWl1R2RMRkR3M0hDSTdGaU1xZnJHUllucHlkc2VKaEFPZ1JvXzlrWXY5MHlNR2VUbXpEbHItZE0y?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEc1M1dIN2xpeUE1Y2hqNE9UWTZzU25lcURvRkZJNnM4ZFpRZ0M1aG5KRzk3QkdOZURHVzNzbmRCZ1h1SkdfSEpMcThiVkZRRzNzejNGd2R1TnhvZVRjSkRZUWFhSTVpNEpaRklsVXpBWEZoVnMybDJxZ2VOX2MxTmdldVFIT1M4dHFzclM0Zk1WbzJZN0tucS1WX0R2YkRRZDg2VE5kUnNuNHM?oc=5",
+      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-11-30",
-      "title": "Arabica Coffee Settles Sharply Lower on Higher ICE Inventories - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0tqdGR4aTNIeWwtVDhQVnhaSzNCbkRmOS0tRXVTbjNsQlJCV25NLXduY2U4c1FaSkdSM1ZybGhJbWdqNWVvN2tLWXdnUXZhYUs3alA0VHNOOGVkcEZOSk5qeGJDdjk1eHpMaXJxU2xPVXZmVWdVNUFuTVNaOUs1TElncFo5RDdabTdzZXNRUWtaOE1iRHJRSUNNOTdQanZEZ1dwR19tNzkyQQ?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "Coffee Price Vietnam, 29 Nov 2026: EUR 6.87/kg FOB - CMB News",
-      "domain": "CMB News",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGwzb210alJYSVUwVzFoZ0ZBT2J6cGRHMkIweGlzZUtwRUN2TkpwSkdpdko5UUQ5VmhQTVlrSFh3bUdXM0FzVnJpaTV5aUhyU0pVQXhRUDdzRHdSQkRwLVFxRVFzY3htbXpmT2NkWW5rLUtpd3JjbWp6TU5ON0RwSnRmRGI3aTJpS2xDbHdB?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Coffee Prices Undercut by Rising Brazil Coffee Exports - Yahoo Finance",
+      "date": "2026-11-11",
+      "title": "Coffee Prices Tumble with Global Supplies on the Rise - Yahoo Finance",
       "domain": "Yahoo Finance",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTElXN2ZhdnB0SnIwTk1DQzJ5NlFNdXltVzVZZDM1RDcxeExhdC11Y005Q1FPaDFKcFJuUFhxUlJIR2RtUDBZVFgyeDdDWkdzQjVQVDZob2dEU1lnR05mVnlpTHNMeXZoejRGXzhVT0k4bnVOU3NGMmdTcXdTMFB1U19pWGlGNldhQ2NOSUJrV1N0S3JuX2c0THdfUTd4Qlk1VHZWM2RjZEFEQQ?oc=5",
-      "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV1JGQjFBZmIzazR6dVd5YUhuZWxMWFdMeldqSTk0Tk1ya3JwZE1Xd005QWphNTkyYTRjNkYxYm5US3ZQbnZ5cnMxZ2lJMFdPNjA4NFFNUUM2NHAwR01RdjN5alpNXzhmeEZrVzhySWlDQ213c09NWWxha29keVZvc0Q5SXkxUDhZWEIyaERDTjFEYkdTT1hBZGpQNS1rc1ZmN2ZFNC16NVZfdw?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
