@@ -44,23 +44,23 @@
     "usd_brl": {
       "symbol": "BRL=X",
       "label": "USD/BRL",
-      "date": "2026-12-02",
-      "value": 5.589600086212158,
-      "prior_value": 5.567399978637695,
-      "prior_date": "2026-12-01",
-      "change": 0.02220010757446289,
-      "change_pct": 0.3987517990380692,
+      "date": "2026-12-03",
+      "value": 5.617800235748291,
+      "prior_value": 5.590700149536133,
+      "prior_date": "2026-12-02",
+      "change": 0.027100086212158203,
+      "change_pct": 0.48473510450040375,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-12-02",
-      "value": 104.74700164794922,
-      "prior_value": 104.72000122070312,
-      "prior_date": "2026-12-01",
-      "change": 0.02700042724609375,
-      "change_pct": 0.025783448177381964,
+      "date": "2026-12-03",
+      "value": 104.98600006103516,
+      "prior_value": 104.83999633789062,
+      "prior_date": "2026-12-02",
+      "change": 0.14600372314453125,
+      "change_pct": 0.13926338062238514,
       "source": "Yahoo Finance"
     }
   },
@@ -732,30 +732,39 @@
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-01",
-      "title": "Coffee Prices Pressured Amid Signs of Abundant Supplies - TradingView",
-      "domain": "TradingView",
+      "date": "2026-12-02",
+      "title": "Liquidity is low, Arabica prices rise, while robusta continues to decline, Cepea - Comunicaffe International",
+      "domain": "Comunicaffe International",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHlOOEJBdnUyMEpTVWFPY1Zsa2NfRlJGb0N5b3ZadlhYeG9vOTN5bEhVUEZuaTRrbTlYaE0waE82OVJwcWhFQzBpb05QQW9yX3ZoNlp3S3hFeVV4X1N5Y0kxakxTQS1RWUdweTVtdy1vSXpSNEpWYU5XM3RuWG15Y3A4MVg5OC00VmRxTzBscy1SRTdUWGkyMVVtRTd4Qjkxd0NPcGVqd2JON0pEM2JjY3lxVFc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUVJTVhtbERmMVgxWExNM3ZJUGtvQ1UyQ1ZETDM3NUpZdlF0UlAzWDNHaHEzWG95UHhmekJKaUlSLWJPVXFYM3NvMFJzeGhHWWxxSXc5T1hyX3RVRGFzcEVTMjhBMW1aZ1U5VTRpRG91eG9RNFBYaDRyLWpReGVTRzJKdVlCTGFfMUJmeGRIZzl0YkpNcURXRTlyTW1Ma3ZYcFBEM1plVEJfdw?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Coffee Prices Finish Higher on Mild Short Covering - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjRfODhMVVE1dl9RNVVVSzAwZVpObXBkTDljb0Z1YndTeEw1YVZXNVNwQ1FnUENsbG1qU1JuS3lBdHE4MDB2dkJQU2poSkx3SUo0eTNTWU1xZk9SZGZzX0dOdUNQVHhwVUZSTXBhdUdwVXhrN1A2WWtHVHVYNmowS21Pczk3YjhMVG9Oa2tmeWlHRWJvQm4yYUxR?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
       "date": "2026-12-01",
-      "title": "Abundant Coffee Supplies Pressures Prices - Barchart.com",
-      "domain": "Barchart.com",
+      "title": "Coffee futures fall in the first trading session of December as Brazilian specialty Robusta commands $700 per kilo - Comunicaffe International",
+      "domain": "Comunicaffe International",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeklnWklEN2hZalhMcjhvZEp5ZFcyMmE1bzVBckNoZkQzT1NaUnVjNWh0aWRDSVJkWmlSSTdJTzByZUVyeTZZeHJjS3VjNjdjSGpyTmdpaHJGc25pTm1EMjhYUUlXdEZOMDZxSzF5NlJMY0gzaW5nRVdfdWc3dVdjeFphbEFveDhFcDA4UUJR?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRnRrM1FPUVIzZ2lKOXl1cEZ2YTY0U0dSVjJuMmNQcVhjTDhLTHZkaVdndVE0YmJ6NkJZLXBpTC0tOHpKcFNTMVkxNFBtSmp0Mm5VM0dnNEFWdUhlaWRFMG4xQ3ZnMTJyUTJBcGpLdDJRbHdvNnl0cGZzNjhUcjc0YjNUaVIweldjUDhCSzNFV2ZTSWdhN2JQRHl6Z2JtekNFMGF0NzE3TW96bEZNMzBnVlgzcDdZRl9vMVhnWU1Nc0dqRGF3Z2FubVVtWjByU3NCNnUxUQ?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
       "discovered_by": "Google News RSS"
     },
     {
       "date": "2026-11-30",
-      "title": "Coffee Production in India Down Nearly 7% as Arabica Declines - Daily Coffee News by Roast Magazine",
-      "domain": "Daily Coffee News by Roast Magazine",
+      "title": "Arabica Coffee Settles Sharply Lower on Higher ICE Inventories - Yahoo Finance",
+      "domain": "Yahoo Finance",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYWdCREdrUHpHMzQwb1o2cF9BTFM0eDZuRVBXaE1kaTBEeHAtNTAxa1Judk1fOEtqTUxhOTU0ZTB1OGpCbm9xemVnd2h1VmlPYjBWcHI0U3BVc256eXJNS1NaWGxUdC1INmxLZ1QxTEdwejNJeUN6eEh6ZjVVVHg0b2xkelgyV29WLWtER1VIR1VLWll2N3BCT0hZY3FjR3JQb3c?oc=5",
-      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekYyYjJIckE2VEhMSm9DS1VLVmluUFo0RFdjT1U5VWRMNkhmX3Rpb3dKTkhIOElDRXFkUS1LQlM0M19meDl5MkdFSWdNN2doQ3VwczVoUG5YamV4bXNnS3hOLTktWXNuTEE3aWZtS1FGbmxRM09zdHF3LV9JVFU1c19Xb3hEVFZGWlQwSjB3NGZFSFhyYjc5ZGNSbHRfQmNoZWNxakRJTnpYZw?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
@@ -765,15 +774,6 @@
       "source_country": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEc1M1dIN2xpeUE1Y2hqNE9UWTZzU25lcURvRkZJNnM4ZFpRZ0M1aG5KRzk3QkdOZURHVzNzbmRCZ1h1SkdfSEpMcThiVkZRRzNzejNGd2R1TnhvZVRjSkRZUWFhSTVpNEpaRklsVXpBWEZoVnMybDJxZ2VOX2MxTmdldVFIT1M4dHFzclM0Zk1WbzJZN0tucS1WX0R2YkRRZDg2VE5kUnNuNHM?oc=5",
       "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Coffee Prices Tumble with Global Supplies on the Rise - Yahoo Finance",
-      "domain": "Yahoo Finance",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV1JGQjFBZmIzazR6dVd5YUhuZWxMWFdMeldqSTk0Tk1ya3JwZE1Xd005QWphNTkyYTRjNkYxYm5US3ZQbnZ5cnMxZ2lJMFdPNjA4NFFNUUM2NHAwR01RdjN5alpNXzhmeEZrVzhySWlDQ213c09NWWxha29keVZvc0Q5SXkxUDhZWEIyaERDTjFEYkdTT1hBZGpQNS1rc1ZmN2ZFNC16NVZfdw?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
