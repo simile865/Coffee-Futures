@@ -44,23 +44,23 @@
     "usd_brl": {
       "symbol": "BRL=X",
       "label": "USD/BRL",
-      "date": "2026-12-03",
-      "value": 5.617800235748291,
-      "prior_value": 5.590700149536133,
-      "prior_date": "2026-12-02",
-      "change": 0.027100086212158203,
-      "change_pct": 0.48473510450040375,
+      "date": "2026-12-04",
+      "value": 5.706999778747559,
+      "prior_value": 5.588200092315674,
+      "prior_date": "2026-12-03",
+      "change": 0.11879968643188477,
+      "change_pct": 2.1259025172567827,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-12-03",
-      "value": 104.98600006103516,
-      "prior_value": 104.83999633789062,
-      "prior_date": "2026-12-02",
-      "change": 0.14600372314453125,
-      "change_pct": 0.13926338062238514,
+      "date": "2026-12-04",
+      "value": 104.91200256347656,
+      "prior_value": 105.04000091552734,
+      "prior_date": "2026-12-03",
+      "change": -0.12799835205078125,
+      "change_pct": -0.12185676974024107,
       "source": "Yahoo Finance"
     }
   },
@@ -723,48 +723,57 @@
   },
   "news_reports": [
     {
-      "date": "2026-11-30",
-      "title": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply - Bloomberg.com",
+      "date": "2026-12-04",
+      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland - Bloomberg.com",
       "domain": "Bloomberg.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkZBQjZTbG9fTlRiMTc0QTFCSk5BZ1UtVFVKOWkzUXkwbk5QeWdFU0dCUHE4cFc5dTh4WXJ0NDVkQ21oczFFYTBiVlV0UW5VRjZTZk9IdmFUai1SazQ4aC0tcF96OVFvaHRuUzMzMFRLR3c2V0VHZWpoVURiTFJwV3FHMlZ2MnJtNDNHUVFPN2o5ZFpkQmYyaDFXSjVNdUctUDg1QS0xUU5KRUp3R1ljWkFnQQ?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGhtTjBJc3c0bGRvYm5tcFRUbEQtOGNhYWc2UEdWRVk2ak05TUhYdUVWUnRhbUowT0dsTTVVQnB2ZFk2VHhRblNYajJEOGNzWUx2Tk5QNXNFaFNJQzNkclB3QUFGWm5tWklNR0VpR0pvTGpJRzB0dFNOdndXa1lwa3oxU1R6WDFvYzl6NWlJblZ0dmRwam5IenF4WjZIYVVYWkdZYlpVX0d5TEd0UXdUam9SNTM?oc=5",
+      "impact": "天气相关，需关注是否影响巴西、越南或哥伦比亚产区产量与品质。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-02",
-      "title": "Liquidity is low, Arabica prices rise, while robusta continues to decline, Cepea - Comunicaffe International",
-      "domain": "Comunicaffe International",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUVJTVhtbERmMVgxWExNM3ZJUGtvQ1UyQ1ZETDM3NUpZdlF0UlAzWDNHaHEzWG95UHhmekJKaUlSLWJPVXFYM3NvMFJzeGhHWWxxSXc5T1hyX3RVRGFzcEVTMjhBMW1aZ1U5VTRpRG91eG9RNFBYaDRyLWpReGVTRzJKdVlCTGFfMUJmeGRIZzl0YkpNcURXRTlyTW1Ma3ZYcFBEM1plVEJfdw?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Coffee Prices Finish Higher on Mild Short Covering - Barchart.com",
+      "date": "2026-12-04",
+      "title": "Coffee Prices Slip on Brazilian Real Weakness and Ample Supplies - Barchart.com",
       "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjRfODhMVVE1dl9RNVVVSzAwZVpObXBkTDljb0Z1YndTeEw1YVZXNVNwQ1FnUENsbG1qU1JuS3lBdHE4MDB2dkJQU2poSkx3SUo0eTNTWU1xZk9SZGZzX0dOdUNQVHhwVUZSTXBhdUdwVXhrN1A2WWtHVHVYNmowS21Pczk3YjhMVG9Oa2tmeWlHRWJvQm4yYUxR?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Coffee futures fall in the first trading session of December as Brazilian specialty Robusta commands $700 per kilo - Comunicaffe International",
-      "domain": "Comunicaffe International",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRnRrM1FPUVIzZ2lKOXl1cEZ2YTY0U0dSVjJuMmNQcVhjTDhLTHZkaVdndVE0YmJ6NkJZLXBpTC0tOHpKcFNTMVkxNFBtSmp0Mm5VM0dnNEFWdUhlaWRFMG4xQ3ZnMTJyUTJBcGpLdDJRbHdvNnl0cGZzNjhUcjc0YjNUaVIweldjUDhCSzNFV2ZTSWdhN2JQRHl6Z2JtekNFMGF0NzE3TW96bEZNMzBnVlgzcDdZRl9vMVhnWU1Nc0dqRGF3Z2FubVVtWjByU3NCNnUxUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZl9hT2pZaURUY0taOE4zYXV1Yjk5U2NZSThKY0JDTzhUc2phVkhFcC1HZFZHTmRiY093WnZLVEVhLUh4ZDc1ZHpWM05PdjJ5a0FJVll0SmZzUUlsbmVoRUt3Q1RrcmlsQlZtRjhCOWJBMkhYaUZlRHphOG1fbnJvZzg0LW5Qa21iSnc1eXRVNEFRQUprcERhb0JMdGU5NFd1aVYwVzZHRktrWVRT?oc=5",
       "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-11-30",
-      "title": "Arabica Coffee Settles Sharply Lower on Higher ICE Inventories - Yahoo Finance",
-      "domain": "Yahoo Finance",
+      "date": "2026-12-04",
+      "title": "Robust Supplies and Brazilian Real Weakness Push Coffee Prices Lower - Barchart.com",
+      "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekYyYjJIckE2VEhMSm9DS1VLVmluUFo0RFdjT1U5VWRMNkhmX3Rpb3dKTkhIOElDRXFkUS1LQlM0M19meDl5MkdFSWdNN2doQ3VwczVoUG5YamV4bXNnS3hOLTktWXNuTEE3aWZtS1FGbmxRM09zdHF3LV9JVFU1c19Xb3hEVFZGWlQwSjB3NGZFSFhyYjc5ZGNSbHRfQmNoZWNxakRJTnpYZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQV9GeEEzVHY1ZngzUVlJR3lYYl9tdERlc21GYUNqNlVuS3hIcWwySUp0WDNVak1XUHk3eDM3ZUdncVBoaXhxWXlpVzZ0VXlWVDJIUjcwRGhGSXJUZ3l5Tk5ILTdEMlNvVThEbjU3V3RocDRrY01BOWYwN1JNQW5WeG51cXF4RVVrTHAzWU9hV2FqaXV4SkRwRGVCcExjTFRhODc4WllSaVN5R2J5UHFBbUpB?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "LOBO TECHNOLOGIES LTD. Filed Amendments to Memorandum - Nasdaq",
+      "domain": "Nasdaq",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVVlcThGTHJmS3pCUWZ5cllDcjlUZ3Y1S25JOGNmUTBCenJXQjlEdlFXM1JYQWI0M1BQZWdsa3BNTG84ZGYyVGRLcFMzNXpoN0JodjdhVzBtcndtNERORy1ZdGFibDVtOVlOc29PYmdhUjA0LVlZYktXU3I0eDBJVXI3ckN2VHFT?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Saker Aviation Services, Inc. Reports Court Dismissal of Petition to Annul Heliport Concession Award on November 23, 2026 - Nasdaq",
+      "domain": "Nasdaq",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXl4TkQyaUtQNHR0ZmJ3OFJFODQ4aFlZSEVnN3VNNy14bmNCanRLQVM4cTZWVFJTTEdEX1Fmamthc2lpQ19lLUxrNEdHY0JJWVV2YVpfREpKU3dTVTFjamc4U3ZkSUNtaFNFRUVtYWQ5OTRMbW0xczhtZzNiU3Y4UjA0OVJZWGtsM2lBNmRXMnJLWXYzdnlEempZU0NFZmxrb3dwbHBfUUs0YXVxRnNLUjNmSHRpT3pKd0E?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Coffee futures mixed as Vietnam exports surge, Colombia promotes new Arabica variety - Comunicaffe International",
+      "domain": "Comunicaffe International",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFd1NHBRWU1ZOGN0OHNBWGR2dkVoWDRWUnNSZUpNcjFRckljdHhhSFNxQUNpT0l0Z2lBTzFqUFd0TXJuZndQNkVfN3RlSFg3cjJIdVhZSGZSVDBkdUhpcXVnejZsTXZOZ3NUcnh6eFBpVjdhb2pweGtQSTVrOTgwT3Z5aHNlVkJsdUxWa0lMS1RvLTA4NXFEaklBWjdjbGdxMXNBdnJKNENSV2dQOFJlMm5B?oc=5",
+      "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
       "discovered_by": "Google News RSS"
     },
     {
@@ -777,20 +786,11 @@
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-09-11",
-      "title": "EXCLUSIVE: Coffee traders' big shipments are set to boost exchange stocks and weigh on prices - Reuters",
-      "domain": "Reuters",
+      "date": "2026-11-17",
+      "title": "Arabica Coffee Settles Higher on Shrinking ICE Inventories - Yahoo Finance",
+      "domain": "Yahoo Finance",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlmT19vMVpqRV82Mnh2WHJoc2xWY2ZYaURaWi1HM0VZWk0xaWhfeTJTRTRpQjFXT0tkdFNRVVg5VWVRWlhOT2hteGVOR3kzYkpaMzBuWlJjcFZtVGk3RVRyMTVsU0FSOGg0blBQM2NSaVo1Zlg4dXhjYV9QSGxZQ3pvVVh5U010NTZ5amZrMG1nSlN1Tk1Fb2k1eVEwaERYRW1sNWJsOTdyZ0laMmhKQ2lHVEphS1k?oc=5",
-      "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-09-01",
-      "title": "Enhancing Arabica and Robusta coffee prices forecasting through machine learning approaches - Nature",
-      "domain": "Nature",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NRkk3dU1xY0d6TDc5Tnc5YUVkZXpnQlk2U2NDSkxjWkJuWXQzWHJFTFRyZWtub3d0ZkVNS0wtQWxpOE1ULUtjVUpTZDI4N2QxdFBwTWh1TUwzMXdCR2Zr?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ1JlaEtCWFhPYlNLeWJ3eGJLM1UyeEQ4ZUZVRE50TE16R2p1dTZraG5oZnJUTG9pZnctLVNkcEFvem1lVTM1ZGI1QnVnY0JxRXotRmQ4OHR1LWppWkQwazFOV1pSX2N4NXRRS0gtMDdqY3puQWpzSTdYOXFYU2RHV21Xa0dpQjNfZzhNOXYyQ1RVa29QWUI4WnVDRzQ5ZVNkQ0V0aG40cTlrOFJBeUE?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     }
