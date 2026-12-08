@@ -44,47 +44,39 @@
     "usd_brl": {
       "symbol": "BRL=X",
       "label": "USD/BRL",
-      "date": "2026-12-04",
-      "value": 5.706999778747559,
-      "prior_value": 5.588200092315674,
-      "prior_date": "2026-12-03",
-      "change": 0.11879968643188477,
-      "change_pct": 2.1259025172567827,
+      "date": "2026-12-08",
+      "value": 5.68720006942749,
+      "prior_value": 5.7006001472473145,
+      "prior_date": "2026-12-07",
+      "change": -0.013400077819824219,
+      "change_pct": -0.23506433487173803,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-12-04",
-      "value": 104.91200256347656,
-      "prior_value": 105.04000091552734,
-      "prior_date": "2026-12-03",
-      "change": -0.12799835205078125,
-      "change_pct": -0.12185676974024107,
+      "date": "2026-12-07",
+      "value": 104.67500305175781,
+      "prior_value": 104.9000015258789,
+      "prior_date": "2026-12-04",
+      "change": -0.22499847412109375,
+      "change_pct": -0.2144885327438117,
       "source": "Yahoo Finance"
     }
   },
   "cftc_cot": {
     "market": "COFFEE C - ICE FUTURES U.S.",
-    "report_date": "2026-11-24",
-    "open_interest": 139904,
-    "managed_money_long": 28915,
-    "managed_money_short": 23225,
-    "managed_money_spread": 17472,
-    "managed_money_net": 5690,
-    "managed_money_prior_net": 9023,
-    "managed_money_net_change": -3333,
-    "managed_money_net_pct_oi": 4.067074565416286,
-    "prior_report_date": "2026-11-17",
+    "report_date": "2026-12-01",
+    "open_interest": 139594,
+    "managed_money_long": 27344,
+    "managed_money_short": 22986,
+    "managed_money_spread": 19159,
+    "managed_money_net": 4358,
+    "managed_money_prior_net": 5690,
+    "managed_money_net_change": -1332,
+    "managed_money_net_pct_oi": 3.1219106838402797,
+    "prior_report_date": "2026-11-24",
     "history": [
-      {
-        "date": "2025-05-20",
-        "long": 44320,
-        "short": 4839,
-        "net": 39481,
-        "open_interest": 150118,
-        "net_pct_oi": 26.299977351150428
-      },
       {
         "date": "2025-05-27",
         "long": 42224,
@@ -716,6 +708,14 @@
         "net": 5690,
         "open_interest": 139904,
         "net_pct_oi": 4.067074565416286
+      },
+      {
+        "date": "2026-12-01",
+        "long": 27344,
+        "short": 22986,
+        "net": 4358,
+        "open_interest": 139594,
+        "net_pct_oi": 3.1219106838402797
       }
     ],
     "source": "CFTC Disaggregated Futures Only",
@@ -723,48 +723,30 @@
   },
   "news_reports": [
     {
+      "date": "2026-12-07",
+      "title": "Robusta Coffee Plummets on Robust Vietnam Supplies - Nasdaq",
+      "domain": "Nasdaq",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFR1enlEeHk4U3pjV180aVMtMVJyakJWc0FocF91VE91LUJwNDZwUDlaek1EQ0g3MDZBUFNzUzlIdGdvZkVuSUdJRUpvNXgtaWM4Z2QzNWRHb3R5aFNWZVd2Q2VId1ZLTHFOTjd2cWoyekFvTXk2WDhuNnkybVlvbUhVWjQ5Zw?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Brazil's 2027/28 coffee output forecast at 71.3 million bags, StoneX says; Arabica down 7.6%, Robusta at record high - Comunicaffe International",
+      "domain": "Comunicaffe International",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXpsVUxkOEhhTDZqb3dhZktJNk91ZEJqOHBVUjI1dld6VDNMd3U3dW5LSUFvazI3eGJ6ZEFHRTNVdDVJYUJwcmxhTXU0SUxvcDdXckFlbV85bGgyczRrMXJBVmxyVE04NnV5eENldjBleklFUzdfbGQ4SkZaYnhLUElzWUdaalIwa2ExLUU4X3VYeUx0ekZPVFh6Q1RkR1diWmVHVVFRQWVGY1ByWW83U0c2VjEteklFYXY1Mlk2c1JsWE5haTZULUZYbGREWFU?oc=5",
+      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
+      "discovered_by": "Google News RSS"
+    },
+    {
       "date": "2026-12-04",
-      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland - Bloomberg.com",
-      "domain": "Bloomberg.com",
+      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland - Bloomberg",
+      "domain": "Bloomberg",
       "source_country": "",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGhtTjBJc3c0bGRvYm5tcFRUbEQtOGNhYWc2UEdWRVk2ak05TUhYdUVWUnRhbUowT0dsTTVVQnB2ZFk2VHhRblNYajJEOGNzWUx2Tk5QNXNFaFNJQzNkclB3QUFGWm5tWklNR0VpR0pvTGpJRzB0dFNOdndXa1lwa3oxU1R6WDFvYzl6NWlJblZ0dmRwam5IenF4WjZIYVVYWkdZYlpVX0d5TEd0UXdUam9SNTM?oc=5",
       "impact": "天气相关，需关注是否影响巴西、越南或哥伦比亚产区产量与品质。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Coffee Prices Slip on Brazilian Real Weakness and Ample Supplies - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZl9hT2pZaURUY0taOE4zYXV1Yjk5U2NZSThKY0JDTzhUc2phVkhFcC1HZFZHTmRiY093WnZLVEVhLUh4ZDc1ZHpWM05PdjJ5a0FJVll0SmZzUUlsbmVoRUt3Q1RrcmlsQlZtRjhCOWJBMkhYaUZlRHphOG1fbnJvZzg0LW5Qa21iSnc1eXRVNEFRQUprcERhb0JMdGU5NFd1aVYwVzZHRktrWVRT?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Robust Supplies and Brazilian Real Weakness Push Coffee Prices Lower - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQV9GeEEzVHY1ZngzUVlJR3lYYl9tdERlc21GYUNqNlVuS3hIcWwySUp0WDNVak1XUHk3eDM3ZUdncVBoaXhxWXlpVzZ0VXlWVDJIUjcwRGhGSXJUZ3l5Tk5ILTdEMlNvVThEbjU3V3RocDRrY01BOWYwN1JNQW5WeG51cXF4RVVrTHAzWU9hV2FqaXV4SkRwRGVCcExjTFRhODc4WllSaVN5R2J5UHFBbUpB?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "LOBO TECHNOLOGIES LTD. Filed Amendments to Memorandum - Nasdaq",
-      "domain": "Nasdaq",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVVlcThGTHJmS3pCUWZ5cllDcjlUZ3Y1S25JOGNmUTBCenJXQjlEdlFXM1JYQWI0M1BQZWdsa3BNTG84ZGYyVGRLcFMzNXpoN0JodjdhVzBtcndtNERORy1ZdGFibDVtOVlOc29PYmdhUjA0LVlZYktXU3I0eDBJVXI3ckN2VHFT?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Saker Aviation Services, Inc. Reports Court Dismissal of Petition to Annul Heliport Concession Award on November 23, 2026 - Nasdaq",
-      "domain": "Nasdaq",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXl4TkQyaUtQNHR0ZmJ3OFJFODQ4aFlZSEVnN3VNNy14bmNCanRLQVM4cTZWVFJTTEdEX1Fmamthc2lpQ19lLUxrNEdHY0JJWVV2YVpfREpKU3dTVTFjamc4U3ZkSUNtaFNFRUVtYWQ5OTRMbW0xczhtZzNiU3Y4UjA0OVJZWGtsM2lBNmRXMnJLWXYzdnlEempZU0NFZmxrb3dwbHBfUUs0YXVxRnNLUjNmSHRpT3pKd0E?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
@@ -774,6 +756,24 @@
       "source_country": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFd1NHBRWU1ZOGN0OHNBWGR2dkVoWDRWUnNSZUpNcjFRckljdHhhSFNxQUNpT0l0Z2lBTzFqUFd0TXJuZndQNkVfN3RlSFg3cjJIdVhZSGZSVDBkdUhpcXVnejZsTXZOZ3NUcnh6eFBpVjdhb2pweGtQSTVrOTgwT3Z5aHNlVkJsdUxWa0lMS1RvLTA4NXFEaklBWjdjbGdxMXNBdnJKNENSV2dQOFJlMm5B?oc=5",
       "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Robusta Coffee Prices Slip on Larger Vietnam Exports - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3lHU1k1TlIza19yTVJXQVNRSVZhTU0tTmJNamU5N2U2Rm5EZVFvRFg4SzQ0VHBJMVNBUUpjRlNRa1lXQk05NkZTYk1DZTNCMW5UVU9nQmk5MWpKNFNMbWlEQ2h4S2FmdExMNS1nUWJQbVBNdWF4N2R3cTBMXzc4MVJ3WFJScHRWRDJ5S3UxLWo4U3lhbGEyY1NtTEw?oc=5",
+      "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Coffee Prices Finish Higher on Mild Short Covering - Nasdaq",
+      "domain": "Nasdaq",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVZBa3pGRDA0VHNXandEbzZBSkl5QnZPUWo1T3RFVFRkQUlWUDFremJ1dVVnM3RuaHpwMTEwYXlVMkdBcE15VndBQTR0cmpQUElTSi01a3VoYkxFS1VxVnpBSVUyV3YyMTd4Rm5WRDVaNzVaVnJ3VVBOYWFOUlhxT1JaMGZHQQ?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
