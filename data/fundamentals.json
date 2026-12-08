@@ -45,22 +45,22 @@
       "symbol": "BRL=X",
       "label": "USD/BRL",
       "date": "2026-12-08",
-      "value": 5.68720006942749,
+      "value": 5.710700035095215,
       "prior_value": 5.7006001472473145,
       "prior_date": "2026-12-07",
-      "change": -0.013400077819824219,
-      "change_pct": -0.23506433487173803,
+      "change": 0.01009988784790039,
+      "change_pct": 0.17717236057641034,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-12-07",
-      "value": 104.67500305175781,
-      "prior_value": 104.9000015258789,
-      "prior_date": "2026-12-04",
-      "change": -0.22499847412109375,
-      "change_pct": -0.2144885327438117,
+      "date": "2026-12-08",
+      "value": 104.74199676513672,
+      "prior_value": 104.63999938964844,
+      "prior_date": "2026-12-07",
+      "change": 0.10199737548828125,
+      "change_pct": 0.09747455665445215,
       "source": "Yahoo Finance"
     }
   },
@@ -723,30 +723,57 @@
   },
   "news_reports": [
     {
-      "date": "2026-12-07",
-      "title": "Robusta Coffee Plummets on Robust Vietnam Supplies - Nasdaq",
-      "domain": "Nasdaq",
+      "date": "2026-12-04",
+      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland - Bloomberg.com",
+      "domain": "Bloomberg.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFR1enlEeHk4U3pjV180aVMtMVJyakJWc0FocF91VE91LUJwNDZwUDlaek1EQ0g3MDZBUFNzUzlIdGdvZkVuSUdJRUpvNXgtaWM4Z2QzNWRHb3R5aFNWZVd2Q2VId1ZLTHFOTjd2cWoyekFvTXk2WDhuNnkybVlvbUhVWjQ5Zw?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGhtTjBJc3c0bGRvYm5tcFRUbEQtOGNhYWc2UEdWRVk2ak05TUhYdUVWUnRhbUowT0dsTTVVQnB2ZFk2VHhRblNYajJEOGNzWUx2Tk5QNXNFaFNJQzNkclB3QUFGWm5tWklNR0VpR0pvTGpJRzB0dFNOdndXa1lwa3oxU1R6WDFvYzl6NWlJblZ0dmRwam5IenF4WjZIYVVYWkdZYlpVX0d5TEd0UXdUam9SNTM?oc=5",
+      "impact": "天气相关，需关注是否影响巴西、越南或哥伦比亚产区产量与品质。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-06",
-      "title": "Brazil's 2027/28 coffee output forecast at 71.3 million bags, StoneX says; Arabica down 7.6%, Robusta at record high - Comunicaffe International",
+      "date": "2026-12-08",
+      "title": "Robusta Coffee Sinks on Robust Global Supplies - Nasdaq",
+      "domain": "Nasdaq",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd2JpbmU3dEJCZ3JQYUdUVVJjM09sVTRBSTM4Vk9wY29nYjdsOVBNVGFycWdkM3NPcEFoUW02N1cwdXh6NzRxcFNvTDg1OUs4di03a0RDV0I4Tkd2VjlYMTh5S3p0SU0td3V1OGY2a3AxMUQ5U2VBTXlkWm0wYU9pOQ?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Usda forecasts record Vietnam output of 33.2 million bags for MY2026/27, exports at 30.5m - Comunicaffe International",
       "domain": "Comunicaffe International",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXpsVUxkOEhhTDZqb3dhZktJNk91ZEJqOHBVUjI1dld6VDNMd3U3dW5LSUFvazI3eGJ6ZEFHRTNVdDVJYUJwcmxhTXU0SUxvcDdXckFlbV85bGgyczRrMXJBVmxyVE04NnV5eENldjBleklFUzdfbGQ4SkZaYnhLUElzWUdaalIwa2ExLUU4X3VYeUx0ekZPVFh6Q1RkR1diWmVHVVFRQWVGY1ByWW83U0c2VjEteklFYXY1Mlk2c1JsWE5haTZULUZYbGREWFU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEloR0dCTDg3UjlTdnF4RXNQMWwxNF9jYkdyVDREZFN3SXluQ294MHJYNElDRTd3SWw5OFY3WVVlbl9JQWk5cU5iSzVHSUdhSEFOa0NZd3gzcjdqSFgxVzlDMXpSXy1hWGFxcElPUGdubVFmVi1ESlFCdDgwc3BLMlZNck5Xc0l4Tm03alNRR3NUMldudjZtWHJ6MnpGa0o5SDBzME5oNk9Ha2MzUEdkMGYwWTE4bUtmUE5LeEo0LWE?oc=5",
       "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-04",
-      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland - Bloomberg",
+      "date": "2026-12-08",
+      "title": "Brazil Real Weakness and Ample Supplies Pressure Coffee Prices - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFd6VzdQZFNVdmpqOUVhaVRlU0R4MXhac05Nb0hHWlZ1d2JRdmJrVUNacUhkTVoydlJxYkVsX0NyTEpTVVQ5UG9yV0kwMzZUS1ZpRUNfTEVWOVdOYWpCRXp6Rmt5M1Y2Y2hFVFpIQ1lxdnU3dWpqSXgwazU2dmRLMTQzUUg3VEU3SU1lSG5qRWU4QTFaZzU2Wmt3U1YtM2tUbWpBVW1zSE1OUQ?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Robusta Coffee Sinks on Robust Global Supplies - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUUJCTENQSmVEb0t0RE1YbGdmQW1wYnM4MWY4d2x2amhBRUliZDdMNXpHT214dzU5ZS1ydWd3RFRNZ1RtX3VaNjNLSlBab2tOdWh1bmY5dnJ2SVc0WW1qVE9yWndNMjM2Y1R4NloybUdnQzBPbnVVcHV1cVVOLUNGNC1jdXRoemZBWWw3Z0Vqc2JaZ2RS?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook - Bloomberg",
       "domain": "Bloomberg",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdGhtTjBJc3c0bGRvYm5tcFRUbEQtOGNhYWc2UEdWRVk2ak05TUhYdUVWUnRhbUowT0dsTTVVQnB2ZFk2VHhRblNYajJEOGNzWUx2Tk5QNXNFaFNJQzNkclB3QUFGWm5tWklNR0VpR0pvTGpJRzB0dFNOdndXa1lwa3oxU1R6WDFvYzl6NWlJblZ0dmRwam5IenF4WjZIYVVYWkdZYlpVX0d5TEd0UXdUam9SNTM?oc=5",
-      "impact": "天气相关，需关注是否影响巴西、越南或哥伦比亚产区产量与品质。",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUXU1Rklzd2QxNEtvdjg5NEZ6UFRRREQ1Y3lmcndVSnVva0tzNzNtYXNGSzlIYzY3YmNVa2I1bURNQWxXWkg0UmotVHFZdkM3NjJtZ3FPcWd4RzVHQWlrVmNWQ3pxa1owOW9RajFtMGU2V0c3NGFZZVp4M3h4UTZRS2xGVVoxeVNVWF9JMi1NZlV4SVdjZGFJQVJ1X1N1cTNoZ19BQnRaRTFDZDRaTUtPeg?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
       "discovered_by": "Google News RSS"
     },
     {
@@ -759,39 +786,12 @@
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-03",
-      "title": "Robusta Coffee Prices Slip on Larger Vietnam Exports - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3lHU1k1TlIza19yTVJXQVNRSVZhTU0tTmJNamU5N2U2Rm5EZVFvRFg4SzQ0VHBJMVNBUUpjRlNRa1lXQk05NkZTYk1DZTNCMW5UVU9nQmk5MWpKNFNMbWlEQ2h4S2FmdExMNS1nUWJQbVBNdWF4N2R3cTBMXzc4MVJ3WFJScHRWRDJ5S3UxLWo4U3lhbGEyY1NtTEw?oc=5",
-      "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Coffee Prices Finish Higher on Mild Short Covering - Nasdaq",
-      "domain": "Nasdaq",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVZBa3pGRDA0VHNXandEbzZBSkl5QnZPUWo1T3RFVFRkQUlWUDFremJ1dVVnM3RuaHpwMTEwYXlVMkdBcE15VndBQTR0cmpQUElTSi01a3VoYkxFS1VxVnpBSVUyV3YyMTd4Rm5WRDVaNzVaVnJ3VVBOYWFOUlhxT1JaMGZHQQ?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
-      "discovered_by": "Google News RSS"
-    },
-    {
       "date": "2026-11-19",
       "title": "Brazil’s Record Coffee Harvest Comes with Quality and Stock Concerns - Daily Coffee News by Roast Magazine",
       "domain": "Daily Coffee News by Roast Magazine",
       "source_country": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEc1M1dIN2xpeUE1Y2hqNE9UWTZzU25lcURvRkZJNnM4ZFpRZ0M1aG5KRzk3QkdOZURHVzNzbmRCZ1h1SkdfSEpMcThiVkZRRzNzejNGd2R1TnhvZVRjSkRZUWFhSTVpNEpaRklsVXpBWEZoVnMybDJxZ2VOX2MxTmdldVFIT1M4dHFzclM0Zk1WbzJZN0tucS1WX0R2YkRRZDg2VE5kUnNuNHM?oc=5",
       "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Arabica Coffee Settles Higher on Shrinking ICE Inventories - Yahoo Finance",
-      "domain": "Yahoo Finance",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ1JlaEtCWFhPYlNLeWJ3eGJLM1UyeEQ4ZUZVRE50TE16R2p1dTZraG5oZnJUTG9pZnctLVNkcEFvem1lVTM1ZGI1QnVnY0JxRXotRmQ4OHR1LWppWkQwazFOV1pSX2N4NXRRS0gtMDdqY3puQWpzSTdYOXFYU2RHV21Xa0dpQjNfZzhNOXYyQ1RVa29QWUI4WnVDRzQ5ZVNkQ0V0aG40cTlrOFJBeUE?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     }
   ]
