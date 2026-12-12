@@ -45,46 +45,38 @@
       "symbol": "BRL=X",
       "label": "USD/BRL",
       "date": "2026-12-11",
-      "value": 5.777900218963623,
+      "value": 5.7754998207092285,
       "prior_value": 5.676599979400635,
       "prior_date": "2026-12-10",
-      "change": 0.10130023956298828,
-      "change_pct": 1.7845231288198697,
+      "change": 0.09889984130859375,
+      "change_pct": 1.7422372840694003,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
       "date": "2026-12-11",
-      "value": 105.6709976196289,
+      "value": 105.49299621582031,
       "prior_value": 105.66999816894531,
       "prior_date": "2026-12-10",
-      "change": 0.00099945068359375,
-      "change_pct": 0.000945822561665826,
+      "change": -0.177001953125,
+      "change_pct": -0.16750445366906233,
       "source": "Yahoo Finance"
     }
   },
   "cftc_cot": {
     "market": "COFFEE C - ICE FUTURES U.S.",
-    "report_date": "2026-12-01",
-    "open_interest": 139594,
-    "managed_money_long": 27344,
-    "managed_money_short": 22986,
-    "managed_money_spread": 19159,
-    "managed_money_net": 4358,
-    "managed_money_prior_net": 5690,
-    "managed_money_net_change": -1332,
-    "managed_money_net_pct_oi": 3.1219106838402797,
-    "prior_report_date": "2026-11-24",
+    "report_date": "2026-12-08",
+    "open_interest": 136555,
+    "managed_money_long": 26624,
+    "managed_money_short": 23385,
+    "managed_money_spread": 18687,
+    "managed_money_net": 3239,
+    "managed_money_prior_net": 4358,
+    "managed_money_net_change": -1119,
+    "managed_money_net_pct_oi": 2.371938046940793,
+    "prior_report_date": "2026-12-01",
     "history": [
-      {
-        "date": "2025-05-27",
-        "long": 42224,
-        "short": 5270,
-        "net": 36954,
-        "open_interest": 153055,
-        "net_pct_oi": 24.144261866649245
-      },
       {
         "date": "2025-06-03",
         "long": 37423,
@@ -716,6 +708,14 @@
         "net": 4358,
         "open_interest": 139594,
         "net_pct_oi": 3.1219106838402797
+      },
+      {
+        "date": "2026-12-08",
+        "long": 26624,
+        "short": 23385,
+        "net": 3239,
+        "open_interest": 136555,
+        "net_pct_oi": 2.371938046940793
       }
     ],
     "source": "CFTC Disaggregated Futures Only",
@@ -723,21 +723,21 @@
   },
   "news_reports": [
     {
-      "date": "2026-12-07",
-      "title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook - Bloomberg.com",
-      "domain": "Bloomberg.com",
+      "date": "2026-12-11",
+      "title": "Coffee Prices Lose Ground Ahead of the Weekend - Yahoo Finance",
+      "domain": "Yahoo Finance",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUXU1Rklzd2QxNEtvdjg5NEZ6UFRRREQ1Y3lmcndVSnVva0tzNzNtYXNGSzlIYzY3YmNVa2I1bURNQWxXWkg0UmotVHFZdkM3NjJtZ3FPcWd4RzVHQWlrVmNWQ3pxa1owOW9RajFtMGU2V0c3NGFZZVp4M3h4UTZRS2xGVVoxeVNVWF9JMi1NZlV4SVdjZGFJQVJ1X1N1cTNoZ19BQnRaRTFDZDRaTUtPeg?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWlN6N1RsbXd3S054Rm9uT21hYjVmWmNhWVRGVV82QnNaelN6NGZmaFMya3VCYktzTFM0OG5kc1N3T1lwTjdyYWNkay1zNVRhSUVvNDhVRjhfblJ3Q1pZaHFyOWoyaUt1SVNhblpta21GSS1PUUxJbzB0VnRXZ2U2SWE1clVza1dsSVNHX3FWOVg2UUNEZHJsMnZwckhLS1NxRUxn?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-10",
-      "title": "Arabica Coffee Supported by Prospects for Index Rebalance Buying - Yahoo Finance",
-      "domain": "Yahoo Finance",
+      "date": "2026-12-11",
+      "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling - Barchart.com",
+      "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE1MWl9lMGF5WGVpUzFucTdrellzV0lRNnFHa3NCMDJ0Wmk5bElIS3VmR0ZlZzlqRnJRWkJ2N1Q2SjZHOUNBUXFkV1hUMHNUWE9NbGFxZHRyM2RxNVUtU2UtVTh5Rks2V0dFd3gzZUszLWRMbVFBbDhYS0dWU0Z2R3QxMGRHLWwyUFB5Vk5FMFBoT0tXaG9TUjFsNzFlekpPaFlkTVZTZEhsOFctdDFv?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGRZV2ZMU2JGMzhoVWROYzE1YWtXNnNYUnJKQlFLd1l5MGlmQWNvQ3lnU3pxMGthN0RGajVMaW42OGZmTkVScW1QN1FteHdSZURGaG5pTmJVYVJyaTkyM1VKeFZMTUtyQmhaMFZSRXdIY1ItVU9jQnZuUjM1dm9jXzU1T1BXZWFRNG83ZldFUDIweHNxajVRdFh2ZkRYNVplbFowcVpvM19Qdw?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
       "discovered_by": "Google News RSS"
     },
     {
@@ -777,21 +777,21 @@
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-08",
-      "title": "Robusta futures fall to new lows, Arabica edges higher; Colombian exports slip, in Mexico Nestlé reaches deal with Chiapas coffee growers - Comunicaffe International",
+      "date": "2026-12-09",
+      "title": "Coffee futures climb on annual commodity index rebalancing, NY certified stocks at 5-month highs, while the EUDR looms - Comunicaffe International",
       "domain": "Comunicaffe International",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMktNRVNJekJTcDNkUmJBMVpwV09kSUpqb2NBemFNUy12VFJ2aVRZUzBxMU9UcmRfNmZiT3liQ1JYaEZzVTZDbVRNODNQc3pQUzlnSUpZbng4QlVYbUZGSVVaNFhzdXJhSFQ3VUMyVmlIYUdhRDBCZGpOWl9ERW5ETExTbHcxV3U2MS1EQ1BIWDlYSmpvVXRCSzBNektZbmIwTUxtSnI0ZG1IbnJ4eXpMU1hTZ1B3WDBlcnc4cWN0TlVfb2xjQTRwY25TRjZPLWpVcEhCSEZB?oc=5",
-      "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaVdWMGlDbXFZZnRkQjJLZHF2QXZNdTZicG10aEhZa1VxeVpxcnJDSmtFTVQzcDBMVGNYeXdtaG1LQk9xOUhXc1Q3WHRZTG4xVml6ZTgxanZHZ3V1TDYtYVBNOFB5QjdlSVJBQ25vdkdPXzk1WnhYRFNKelE2QzNpYTF5QmlncHgxSk9uMHpvS25GTEh2NkR5VXY0X2RqOGl0S3NfVWhwZ3NRUGVRczBHMlhqZXZvNkVFeWNaalZvblV0YnUwZjQxeElMVVZoQlNiVEcxU1A2enVmanl4akE4?oc=5",
+      "impact": "库存相关，可能影响近月支撑、价差和交割预期。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-07",
-      "title": "Arabica Coffee Prices Recover as the Dollar Weakens - TradingView",
-      "domain": "TradingView",
+      "date": "2026-12-08",
+      "title": "Brazil Real Weakness and Ample Supplies Pressure Coffee Prices - Yahoo Finance",
+      "domain": "Yahoo Finance",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYUhQbzFyVDkxd1Q4bUpfWk1KZ3FaWTE3eFNob1pEMUpZLWJYdWtYemdvMWw0eFNJd1NDRkpqbUw3eHhOcVJXZlMxTmh5dHdYV2x1bFBaemltWUtkMnFSMlVTYWhxOGNnNHVWNGJ2cXJyb1QzU1dVNVFUakVlQzhVQkdBLURZWnhyTzB0dnBHSzhSc3Q1Q3RnczJLaGo2aGxkb3R1bklTb3JfR0JhNnc?oc=5",
-      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmZ3N0ludHY5YzdhZHJ3WVVQLWVvMlZPVGw3VFFnRnFVNFFnNXVzVnJPeWVZZUlGNDFMVTBzdGJhZDFucVBrUmZMcl9OS0pXaEUxa3dWMUFsVHNxMWVndmptTUhxX0JUampxYktFYkEzamlhQUhJeUtMMVFIbEd0aHNTcTB0WkZlSUs0YXRRdjlpNl9rWDRra1RGT2NpUzBKdjRsZ3ZkSUg?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
       "discovered_by": "Google News RSS"
     }
   ]
