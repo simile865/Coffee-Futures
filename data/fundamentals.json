@@ -44,23 +44,23 @@
     "usd_brl": {
       "symbol": "BRL=X",
       "label": "USD/BRL",
-      "date": "2026-12-11",
-      "value": 5.7754998207092285,
-      "prior_value": 5.676599979400635,
-      "prior_date": "2026-12-10",
-      "change": 0.09889984130859375,
-      "change_pct": 1.7422372840694003,
+      "date": "2026-12-15",
+      "value": 5.765999794006348,
+      "prior_value": 5.743899822235107,
+      "prior_date": "2026-12-14",
+      "change": 0.022099971771240234,
+      "change_pct": 0.38475552247080336,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-12-11",
-      "value": 105.49299621582031,
-      "prior_value": 105.66999816894531,
-      "prior_date": "2026-12-10",
-      "change": -0.177001953125,
-      "change_pct": -0.16750445366906233,
+      "date": "2026-12-15",
+      "value": 105.91600036621094,
+      "prior_value": 105.91999816894531,
+      "prior_date": "2026-12-14",
+      "change": -0.003997802734375,
+      "change_pct": -0.0037743606528376204,
       "source": "Yahoo Finance"
     }
   },
@@ -723,47 +723,56 @@
   },
   "news_reports": [
     {
-      "date": "2026-12-11",
-      "title": "Coffee Prices Lose Ground Ahead of the Weekend - Yahoo Finance",
-      "domain": "Yahoo Finance",
+      "date": "2026-12-14",
+      "title": "Softs Report: Sugar Rallied On Supply Risks, While Coffee And Cocoa Faced Downward Pressure - TalkMarkets - Howl.Link",
+      "domain": "Howl.Link",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWlN6N1RsbXd3S054Rm9uT21hYjVmWmNhWVRGVV82QnNaelN6NGZmaFMya3VCYktzTFM0OG5kc1N3T1lwTjdyYWNkay1zNVRhSUVvNDhVRjhfblJ3Q1pZaHFyOWoyaUt1SVNhblpta21GSS1PUUxJbzB0VnRXZ2U2SWE1clVza1dsSVNHX3FWOVg2UUNEZHJsMnZwckhLS1NxRUxn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBrVlk0V3RIQUY4ME0tMmJjcUxqVU1DMmlQX29uREJMZ3paVFZ2Nmd0dENxS1Z0d2lWeVIw?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Coffee Growers Concerned in Karnataka as Prices Fall Ahead of Harvest - CoffeeTalk Magazine",
+      "domain": "CoffeeTalk Magazine",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yX1VtT0twYmRpVDNLYWRNVzFKUG43LWhyMHF1a19XWnp1TnZZZUg5NEg0ZlRjLVl3R21rNlBHZDFTbkFuUFhCQXIzZ1prQnhuZmx5TDh4VHd0R0xUeVJ5Sk1ZRWdJR0lMNllocmxR?oc=5",
+      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Coffee Prices Pressured by Adequate Brazilian Rainfall Last Week - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzA3OXlCZ2NuS3I4N2tfRXJLLVJOOVRLbXNkc3FlNV91OGM2UGlTZXpyVHlUdFNoLUhkZ2Iyb3FkZDVTTXgwaHpNNUdUcktGbkl5U1lvUms2M2YxeGVWOURuSTdfdi1RY0N1QmFDdkx5ZG44dG9CRGRmN1U0VXdnNEg1LW5mYnUxZ3ZaN0Fvbk9yUF96VFhRdkllYzBVYWtEZk5ScXItczJvWGl0?oc=5",
+      "impact": "天气相关，需关注是否影响巴西、越南或哥伦比亚产区产量与品质。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Coffee Prices Pressured by Adequate Brazilian Rainfall Last Week - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWhVWk1GMGd3RTdKVWZVY3FxcnM3VEIzSElQMzFqckw5WHZGcXdhbzFZZC0yUERWX1FieTY0MjlmRl9FUFBhV0NNRXZhSEtLT2JXb1pmSzVTZERLa2hKamVzT0pSTmtWZkcyckliTUsyVkZmWklsUzdKYk5YZ1JBbWRldjdTaHIya2lkVWQtNkIxTDBPWWFHMUo5MEo1VXBoOVY4RkI5NUxCWFZh?oc=5",
+      "impact": "天气相关，需关注是否影响巴西、越南或哥伦比亚产区产量与品质。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Coffee futures: London falls to three-year low, New York also weakens, but volatility set to remain high for the time being - Comunicaffe International",
+      "domain": "Comunicaffe International",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzJQRHh3Mjk2S3RuQzlBaUc2aENteE8wSlRYbFVDdExPTG4xdm0zZk0tVHQ1cU9aR3JVdHh2Z3JnZHZVSHpnMGlTY3NHWE1QZ1ZiT1gwS1FxeUM5MDNWWlRPLWFEWTdWbkJhR1k2ZEZmSjdEakdMMGptQXh1Q2V5cHFiaVRjeGh6SDNQZklzUHR1S19JNXgtV2E0RHB0dndrVkwyMUUwVC1qNWxDVlNkdFhDd1BQajhqMXJlTTVUcURyYmpRNVRucG1R?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
       "date": "2026-12-11",
-      "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGRZV2ZMU2JGMzhoVWROYzE1YWtXNnNYUnJKQlFLd1l5MGlmQWNvQ3lnU3pxMGthN0RGajVMaW42OGZmTkVScW1QN1FteHdSZURGaG5pTmJVYVJyaTkyM1VKeFZMTUtyQmhaMFZSRXdIY1ItVU9jQnZuUjM1dm9jXzU1T1BXZWFRNG83ZldFUDIweHNxajVRdFh2ZkRYNVplbFowcVpvM19Qdw?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Coffee Prices Slip on Dollar Strength and Robust Brazil Exports - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEdKeW9tcnpVRW40RW93MHBRWEN6MEFaZjZHWXZFSWNRYXJqNzQyZWtYVVpORHBLTHdiUDc4cEZrbnAtTnc3NWhkalUwdXVwWDl0UUFWak1yLUhwVUxiaVdaV1k0b1FHdTZIQW15eE1oNXpPYTRqNFNDMkl6Y0NnNHJMaHB5SWVJZUwzbDRmTG9rSGtIU2xNbDI0ZjZmX0pHdmI1ZDk0YXlYWjA?oc=5",
-      "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "From harvest to arrival: A roaster’s guide to planning green coffee inventory - Perfect Daily Grind",
-      "domain": "Perfect Daily Grind",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazNGRWo5Ny1mVUxhUF9adXRZNVpQcGhXNGFwTWJ6X21nYW01QlJadGlPZEx3bldWcW1lazhOYWI1U3RZYUJGUDJNeE82R2Jhdk1WMkI2VE91THBGTy1Eenl5SGlocHpFNml3WEc0bU5Ya1pHQzdfRjNkRFRxaWt2N1JjOU93LWVkdW5GQg?oc=5",
-      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Commodity Index Rebalancing Supportive for Coffee Prices - Nasdaq",
+      "title": "Arabica Coffee Supported by Prospects for Index Rebalance Buying - Nasdaq",
       "domain": "Nasdaq",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGhtR0p4eVQ5TnpWR2JNWGJ0RFNpeVhjX2ZPcDRvZGNWTGJfM1dWMFlnQkYxZm4xeUwxVmhyTi1oUWRZYVRiaWdJSnVhY1YxUm80cG0taXlCQThMS0Q4NkhpaVF3ZTZrU1FRaW9wV3F2dGZ5ajN3TUJJUzhoX2Nydm1qT2QzSWRqZ1d4Ng?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORjVNa185Nm1LMUd0YklzR3VUaVEwTS1sdFIwMS1lOHRLOE5ZR3daTEJBNk44cnA2U1k4Qkl1cTZWdDFJSVRBYjZ4Rllfa0hxYnEtRFZLTDZ0MWdyS3VmTnl3bHBNTi12SWIyazZUQnRSUS16eC1PcnFWbE9yOFBtNjBWQUxhM18yUlA5endsdUpxYkk?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
@@ -783,15 +792,6 @@
       "source_country": "",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaVdWMGlDbXFZZnRkQjJLZHF2QXZNdTZicG10aEhZa1VxeVpxcnJDSmtFTVQzcDBMVGNYeXdtaG1LQk9xOUhXc1Q3WHRZTG4xVml6ZTgxanZHZ3V1TDYtYVBNOFB5QjdlSVJBQ25vdkdPXzk1WnhYRFNKelE2QzNpYTF5QmlncHgxSk9uMHpvS25GTEh2NkR5VXY0X2RqOGl0S3NfVWhwZ3NRUGVRczBHMlhqZXZvNkVFeWNaalZvblV0YnUwZjQxeElMVVZoQlNiVEcxU1A2enVmanl4akE4?oc=5",
       "impact": "库存相关，可能影响近月支撑、价差和交割预期。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Brazil Real Weakness and Ample Supplies Pressure Coffee Prices - Yahoo Finance",
-      "domain": "Yahoo Finance",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmZ3N0ludHY5YzdhZHJ3WVVQLWVvMlZPVGw3VFFnRnFVNFFnNXVzVnJPeWVZZUlGNDFMVTBzdGJhZDFucVBrUmZMcl9OS0pXaEUxa3dWMUFsVHNxMWVndmptTUhxX0JUampxYktFYkEzamlhQUhJeUtMMVFIbEd0aHNTcTB0WkZlSUs0YXRRdjlpNl9rWDRra1RGT2NpUzBKdjRsZ3ZkSUg?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
       "discovered_by": "Google News RSS"
     }
   ]
