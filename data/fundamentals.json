@@ -44,23 +44,23 @@
     "usd_brl": {
       "symbol": "BRL=X",
       "label": "USD/BRL",
-      "date": "2026-12-17",
-      "value": 5.706099987030029,
-      "prior_value": 5.781199932098389,
-      "prior_date": "2026-12-16",
-      "change": -0.07509994506835938,
-      "change_pct": -1.2990373270329112,
+      "date": "2026-12-18",
+      "value": 5.673699855804443,
+      "prior_value": 5.76039981842041,
+      "prior_date": "2026-12-17",
+      "change": -0.0866999626159668,
+      "change_pct": -1.505103210695907,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-12-17",
-      "value": 106.12799835205078,
-      "prior_value": 106.62000274658203,
-      "prior_date": "2026-12-16",
-      "change": -0.49200439453125,
-      "change_pct": -0.46145599498872875,
+      "date": "2026-12-18",
+      "value": 106.29499816894531,
+      "prior_value": 106.05000305175781,
+      "prior_date": "2026-12-17",
+      "change": 0.2449951171875,
+      "change_pct": 0.23101849140723726,
       "source": "Yahoo Finance"
     }
   },
@@ -723,12 +723,21 @@
   },
   "news_reports": [
     {
-      "date": "2026-12-17",
-      "title": "Global Coffee Market Outlook: Record Production, Persistent Risks - Daily Coffee News by Roast Magazine",
-      "domain": "Daily Coffee News by Roast Magazine",
+      "date": "2026-12-18",
+      "title": "Coffee prices fall amid forecasts of record global harvest - upi",
+      "domain": "upi",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXBGcmE4OXgzcjc3Nm51N0lxdjB1b24wUlJ3Rk0ySlJ3N2h3MEdCU0UtYjNjZmtPSWtvRTcwR0FPaWdmTC03RXJxVC0wekViTFJ2Qkw5YWJzbEJKZXNjdUo3SlRyOWtlSkNvR3NOTTBaZ01zOHRqb01BSHJFUjh1N0hZTWNobXQySDNCNzJtNG9BaDdJQUFad0U4X1owVjZEaWE0RWt3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1I1YWJBM084RmtSWVZXYXJrMnVQUzREZVpoODRnbDAtRUk3Q1RhRFZibzRidURoSWU3R3Y0SFY0MGIxV01zV3A0WnNjWXhHbTdXeTNhemMtZWl6WF9SQ2dZbGFKZEJ4c0c3a2ZBSTJFMkdBUTFTQ3p1SDlqREdNY0prNTU4NzlObW0tZHk5Sm5NZ3h5Y096UjFB0gGfAUFVX3lxTFAwUXI5TmotMWljUDljX3ZkU0tzclFPLUNBSGVMQVJkeXAtUl9BXzgyZXJkX1A4R1k2VUhuN2Z0UG5HaVEtUE9tR0pDV3ltY2lYbFFYUnJTRHIwb2pKMDVtSnp5OVN5N3ZBdU9xS050ZWt4M1ZtTW12VDA4Y3FwRHdPQ0dyQS1IYllUUkphZ2RYUDFoSENiV1lMVmNWQ09GVQ?oc=5",
       "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Coffee Prices Climb with the Brazilian Real - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHR1VkhtQ2ttbmpibjNPQzIwTE5xT0d6NS01WG9ESi1pTEJEZ0FVZGZCN3RnUS16ZmJIQ0pWQkVrWkJfNjYxVXgxbGdtTGpfOFRYREJRZmRfU0xrQTRyT0xzbHAtX21sVG9iRHBwTU9YeTlVdjB1UmUxczIwZFpuQXhwd2NoR1FqN1c4ZVctaEI?oc=5",
+      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
       "discovered_by": "Google News RSS"
     },
     {
@@ -742,56 +751,47 @@
     },
     {
       "date": "2026-12-16",
-      "title": "Futures Slide as Record Brazilian Shipments Reshape Coffee Market Narrative - www.stonex.com",
-      "domain": "www.stonex.com",
+      "title": "StoneX lifts forecast for global coffee surplus - TipRanks",
+      "domain": "TipRanks",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdC1PS1ZwV0JtNmdYUDRfM0I3SFlCQzdNMEFKSjJYdThHcnNvdWlDWkFqaFFTMXY2aU5CcE9JekR0RDllaTNMNnh5a29fNC1Sd0duMnBfNk9xU1JfREw2dXdGUmMxVEFNb2RHR1JIdHg1RUN5UGs2S183T0R3Q3RWdmZQVXFRRy1tYXRpeU1sRktUd3hQemhpYmdidGR1S0JWTFREay0zeGNrWF9zMDk3dDVWVng?oc=5",
-      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Arabica Coffee Prices Pressured as Supply Concerns Ease - Nasdaq",
-      "domain": "Nasdaq",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3dkVldhYTdZSW4wZUxQOEo0Tk44Qk45UTBsWXI0b1Zfc2sxZWphcmZvdFYtMXE3eHdsNEZENkNtZG16dXFVWC1uZVd5ZklESUZ2WkNMNG4wSlpzR3MtQnFqNnJSa2o5cnc0T0NuSzBqcThXR3Fyc1REM1BtekNNZ1FZN1k5d3pEV1l1dQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWTR5X2JSeXlkU1VPQTU2eVRUTXRWYWdiUV9SakVobHRWWE4zOVhPdDFyckcwT2ZkU1lwUkFPUFFFTzlJT1NYV01zcERQV252MU82TU4xR3BTZ0d2cmkzcnJSSWN5QklSVUJNN1hoYzN3ZkhlYXRUenRrLXd6MnR0SlVFT2ZPN2RUVFpyUDR5YVM3SWRkOUZJ?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
       "date": "2026-12-16",
-      "title": "Arabica Coffee Falls as Supply Concerns Ease - Nasdaq",
-      "domain": "Nasdaq",
+      "title": "Arabica Coffee Prices Pressured as Supply Concerns Ease - Barchart.com",
+      "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZkV4RFhuMVpmbmJVUkRFakd2SVlNM05OTlJNVHpSQ3kwdHRhZnVJM2hmTzlGc1hodGlwNnlTWXp1ejlJNWZVaGtJN0o2V09ZVms2dXdLTEZIOWpqTEdYeWVnMVB5eFlHemt4MEhKd3dTR1hITkd4dm5hQmowZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFFSMDdxXzV5RUNkSWI5Z3BXRGJBYTBkNGZZY082YlgxX3p6bU5yRHR4VmpvbDdScUoxa2FOTl96blF2Q2pYc2FkcnJBLVc1aWhQdG5GMTJ2VHhGSzlqVm1kOEVyQWI4b0VKUEZSaGRkaUtrYlZhMTJLU3hILVBNTGJMTUdiSEVueHRoRmRXNGMtZTZWSU5XZnVQN212R082?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
       "date": "2026-12-16",
-      "title": "USDA forecasts 2026/27 world coffee output at 191.6 million bags - Comunicaffe International",
-      "domain": "Comunicaffe International",
+      "title": "Arabica Coffee Falls as Supply Concerns Ease - Barchart.com",
+      "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSjhoQWVJLS1fNFhRYTZOV3hFSWNtMk5EQUlHWXNGM1ZaQjNodUJkRUFwcFJBcUZMSFhVVERPdURJRGpyeE9IdWt5SkdMVms1Mi1qcUxiUTRnR3E0Qng3SDZ0dzRleUNGT1o1QnVBaFpMYVViVDhqV2o4M0F3MkFHek1wbnZrY0FnZ3Uwb3pYbjBpazhQZXA1YVlGTjZtRXdiaGdjN0FyY29TQkp2Q21xUDVfRTJUbWRmVl9fdG5oZlN3cnJ0SkNsVzRrRXRlYkdXZGpXeTc5UWlPa184NlpGMDhWSThxeEVlSC02S2NZdjZqUXVVNFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeE1jeVZNWXhYNHV2UDFFRFVQUVFJWll5MXJpNnpFU2IzRHdiMFdvMUNjYk9RU3JRZ0JhOF9TNjhVb28wZFFaUTVEWGtTYzJZNnoxZFAyZTdzVW50M1RBcmFEU2ZOUFBuU2NhZ0NZZmYzT3Qwc2Z0Q1ZPbGxBT0FvdWR6cXZLamVhc1dhYnFBY3NWUQ?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-16",
-      "title": "Coffee futures rebound modestly as market awaits USDA figures on production, trade and consumption - Comunicaffe International",
-      "domain": "Comunicaffe International",
+      "date": "2026-12-15",
+      "title": "Coffee Prices Edge Higher on Mild Short Covering - Barchart.com",
+      "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYjM1MFA5UU1VUnpaM1pMUnpQM01uM3FVbG9PZHZWb2lxU2FzaUZJNHRLRVl5dUlNUWZxQzc3Y01lVUlHVXdYNDRJd1VUWVYtVG9La3U0TTJJamNLT1pfQ1JSdm5ONlVQaHotWkNjRmlTQW8wbzB5WVJmdHZnYlVtd2xBVHlwc1dFTmQzVjZ1LTNVN3VleU1kVEZmQktweHpqSHlXSHBOajkzZ0htVVlaUw?oc=5",
-      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYzFDX1NMandSMFlyYk5ZQWpKWGVNRUFXcUhrX1M4Q3djNWdoZTB3N0I4WDJZM0d3cFBFMnlRckxNU2xsajFHT19XWmNLSHlOVndETGdtZE5VVnN2cngwanZHeHZvbm5ERmFya054dVpLWlFHdjdJUkxNSzhwa1BONENDbUNlakFvME8wSmpHcjlkX1N1aHc4?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-14",
-      "title": "USDA Attache: Brazil’s 2020-2021 Coffee Crop Forecast at a Record 67.9 Million Bags - www.stonex.com",
-      "domain": "www.stonex.com",
+      "date": "2026-12-15",
+      "title": "Dollar Weakness Spurs Short Covering in Coffee Futures - Barchart.com",
+      "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaEVjNUtVV1B5SGQxYzZZd1pxUWRPNVQ4aDVwejN1MHl2TEVreG9KSTlCMm5IYzdUcDJBcjQyeVhhMlpVaWpGUTdWNHFwSk9iV2x1U05zSXoyOEw5TjRyRldpeDlZeGJxZ1JPTENjOVFZSWRyRUxlbThuNmpWV0tReUlrOUszRW44eWJEakRXc3FrRzNlX2JNeVZ6a1VfS05wcHVkU1o0enJuRDRZUWxCN1Y0djJGSkw2REZEWUFB?oc=5",
-      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzM1NU9HZTZFLV91VFBWR182dGU1S3VldTJiX2QtR2ROQTlsX1QxZ1U3dDVZcG15TXVzbU9LODJneUktZkdpUW42TTh0d0s5UkxNejdZR0JQRFgwamp5dmxrVmc4MUd0Y0o0T1poWXA1SjF0eGtENl9IVVZYZVdRdV8zOXJOeHpUMGhKaEdwUklERS1WeExhX3RLZV9ZZlk?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     }
   ]
