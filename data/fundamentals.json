@@ -44,23 +44,23 @@
     "usd_brl": {
       "symbol": "BRL=X",
       "label": "USD/BRL",
-      "date": "2026-12-21",
-      "value": 5.657700061798096,
-      "prior_value": 5.66379976272583,
-      "prior_date": "2026-12-18",
-      "change": -0.006099700927734375,
-      "change_pct": -0.10769626722818247,
+      "date": "2026-12-22",
+      "value": 5.66949987411499,
+      "prior_value": 5.67609977722168,
+      "prior_date": "2026-12-21",
+      "change": -0.006599903106689453,
+      "change_pct": -0.11627531871752886,
       "source": "Yahoo Finance"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "U.S. Dollar Index",
-      "date": "2026-12-21",
-      "value": 106.18499755859375,
-      "prior_value": 106.29000091552734,
-      "prior_date": "2026-12-18",
-      "change": -0.10500335693359375,
-      "change_pct": -0.09878949668750484,
+      "date": "2026-12-22",
+      "value": 106.12999725341797,
+      "prior_value": 106.16000366210938,
+      "prior_date": "2026-12-21",
+      "change": -0.03000640869140625,
+      "change_pct": -0.02826526719696802,
       "source": "Yahoo Finance"
     }
   },
@@ -723,48 +723,39 @@
   },
   "news_reports": [
     {
-      "date": "2026-12-21",
-      "title": "Below-Normal Brazil Rains Support Coffee Prices - Nasdaq",
-      "domain": "Nasdaq",
+      "date": "2026-12-22",
+      "title": "Arabica Coffee Turns Lower on Ample Inventories - Barchart.com",
+      "domain": "Barchart.com",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY0hCZlVfb2I3ZEV3QnBQTHhjQ3ZaTnE4SUxNMWtRLUllZEtIb3dta0ZLVFkzZnpUZGNtVlgyWXR2QV8wbFFTVjRfb2JmX0tyOUx6cGZELXVKcnBxNjNjN1JQMVk1R1JENjloYVRNS29qZmVuWEZYSGh0ZjQ2aE9fbTFLRFloQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWh4NXJMMTFIU0oyOUo0c2otTFJVRndaQzkwZmd4dWc0aXhDN2xReHRUU2RXWFliNXg3YjA2YzRrLXhXLVZxakpQRVZFbzB5N3JXeWhPUDNaOURxdlZNWGJVV21rMWpqYUthMGhrbVBDeDdXSmVGdy1UamZCRTVFYXdhLXNWRlgxVi1KLWNHMmd5bkZBMEE?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Coffee Prices Supported by Below-Normal Brazil Rainfall - Barchart.com",
+      "domain": "Barchart.com",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFoweEZLWTQ4a0QydmZBRGNiVE9ZeDUzcEZlNW9pYzlBS3NkMXlmNEE1cTNoNjh1aTJlU013a1pCY1h0S3N1YkFNQXFWSFdZWGF4ZTg0OVFrR1ZFcmw4SFRNU0xoWDZURnlUY3Z5TnVFZTlmNDlYNnJUaEFIZ1l3cFptS1J0X3M0MFlSekJONDl2TkpKYnMxaU9JUkwybUEt?oc=5",
       "impact": "天气相关，需关注是否影响巴西、越南或哥伦比亚产区产量与品质。",
       "discovered_by": "Google News RSS"
     },
     {
       "date": "2026-12-18",
-      "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26 - Daily Coffee News by Roast Magazine",
-      "domain": "Daily Coffee News by Roast Magazine",
+      "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices - TradingView",
+      "domain": "TradingView",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0xGaFlncTFSMGpxZDA5SVQ2ekZ6ZWJ0alM3ZVZfYVlFRVA2TWIycURCcTVMNWlvcVc5NUxwbHFZWHQxTDBtVDRlTlFMeWNkSXNTQWxrOHdaLUJyR2p0RXB3QmVBX2Vlc2ZfRWZfS1VoRVZRNlk3MjJnX2h3dV9HR3BBcWZxOWVWYlVnc2RrZVhLbzhiS1RwTk9FdVRjWHJDQnVaaW5QU0ZuTWxt?oc=5",
-      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Brazilian Real Strength Pushes Coffee Prices Higher - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3p2bHR2WWZHZ0ZwV3BUSjRJRGRRalB6dzMzZWF4VWpMbnFPb3dmV3pCQmZBNjZ2UHZTblR4bWl6U09VeFFYdE16WkxuTXl0R3ZGRzFoelhTYWthYzQyZWhBbXZSeE5SVzhRV3RXTFlsZUhkQl9CLTl6QVdCXzR3ZjRxX1dSM1IzajVHTmR3dHdNZkY4anlaWjFIdw?oc=5",
-      "impact": "主产国相关，需结合出口、天气和产量数据确认影响方向。",
-      "discovered_by": "Google News RSS"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Expectations of Reduced Brazil Coffee Exports Boost Prices - Barchart.com",
-      "domain": "Barchart.com",
-      "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1BYemg3bHVudWdZQnB3VHZBcVkwSHJQM1RNZTlLZ0RqZ0VwbjdMaUkxTFhlNGdhSlhUYjZ1ekx3d0RQWTBrd0xUN21nUnBXd0pMZmJKaS1haXpmQWVWQkkteVFINTlSemZqYVBraGlzNVpOREpYMHVyMW1TR1REem5LNFlWNm1JZWJja2xLOFRIb1pUWjNpMXFiYi1DQ2Q0TzdycQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2E3NE5QNmloMS1meFRSZUtPQVFpUHYwLWdENmF2WXhadXVRa2ozV2tNSjJuU3prM0h2NWdTZGpzQmVLR0psWGxvSEc5azBmVUxHbDFZX3liY2ZqWlVKY192aFhDRlB3ODVheVdWQUNUWDM5WF96NUozTnJZbXBrYWxvNE9XalJiRVQ5T1BUNGVvTHY5czI3THl6aDV4S1V1MGpFTkxEVmRiY3NiQmRtSTAzMENYbTg?oc=5",
       "impact": "出口或物流相关，可能影响现货流通和近月供应节奏。",
       "discovered_by": "Google News RSS"
     },
     {
-      "date": "2026-12-17",
-      "title": "Arabica coffee prices fall as exchange stocks climb - Frontier Africa Reports",
-      "domain": "Frontier Africa Reports",
+      "date": "2026-12-18",
+      "title": "Coffee News Recap, 18 Dec: Robusta prices slip to three-year low following Vietnam harvest prediction, MENA coffee market grows over 8% & other stories - Perfect Daily Grind",
+      "domain": "Perfect Daily Grind",
       "source_country": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGhQdzZ3MzNPczZaSGFsUGdnNEZWaUR3OE1oNjE0U0U5bkU5SUg4SEtzNF9tWVNueWl6Zmxsb3FMRjBwSUZOTmUxUG1WRXdBUWo5bWQtNUdEa0NsZDZ3b25ka1FYSjVBLU0xT1NPSXpCZmJSY3FITE5aT05PZ1JmM29NNl9haTUxd2NvY0piSmZ5WTNidGpiY2lGNA?oc=5",
-      "impact": "库存相关，可能影响近月支撑、价差和交割预期。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lSW0wLW1PRm1sWUYxd2Qta1NLREFtVEhxckNRWU40UWo4bjgyVGpnTVVPMXRWbmlkOGNNSEdNNzVXR1cyQkRaZG1lMld4S3BZUFNxVEVtQWZhOXhISl9qQXFDZFNZZ18wUFA0QXVxaGhSeFJJYnVUZXBrQncwZw?oc=5",
+      "impact": "产量/收成相关，可能改变市场对供应宽松或偏紧的预期。",
       "discovered_by": "Google News RSS"
     },
     {
@@ -791,6 +782,15 @@
       "domain": "Nasdaq",
       "source_country": "",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3dkVldhYTdZSW4wZUxQOEo0Tk44Qk45UTBsWXI0b1Zfc2sxZWphcmZvdFYtMXE3eHdsNEZENkNtZG16dXFVWC1uZVd5ZklESUZ2WkNMNG4wSlpzR3MtQnFqNnJSa2o5cnc0T0NuSzBqcThXR3Fyc1REM1BtekNNZ1FZN1k5d3pEV1l1dQ?oc=5",
+      "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
+      "discovered_by": "Google News RSS"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Dollar Weakness Spurs Short Covering in Coffee Futures - Nasdaq",
+      "domain": "Nasdaq",
+      "source_country": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNVdHZnV5VWw5YmUyOEdCRUtwamhuMjA3TkVkcEdDVVZvWDBsc3J5T2VjNDNDRWEwTFJrOFNXYUtOQllvbC1fWUNWZWZ4WlZKbGVCLVdGRGkwU1dpS3lwVnFSQlNNS0FjT0dTRmJsUHI3VURRMmtJcGZVdlBGcjJQSUFXTDVNUG5PaEdFUEZn?oc=5",
       "impact": "咖啡市场相关更新，需结合价格、库存和持仓数据交叉验证。",
       "discovered_by": "Google News RSS"
     }
